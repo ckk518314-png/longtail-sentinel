@@ -25,7 +25,7 @@ Deadline: 2026-12-16 07:59 CST (2026-12-15 23:59 UTC).
 - [x] Demo video docs/demo.mp4 (2:06 <= 3:00) + docs/DEMO-SCRIPT.md
 - [x] README: setup, .env.example, How CoinGecko, How Solana, attribution
 - [x] Public GitHub repo: https://github.com/ckk518314-png/longtail-sentinel
-- [x] Demo video link: https://github.com/ckk518314-png/longtail-sentinel/blob/main/docs/demo.mp4
+- [x] Demo video link: https://youtu.be/ap9QvaeimTQ
 - [ ] Superteam Earn submit on AI Agents listing + receipt screenshot
 - [ ] Final double-check: rules once, artifact once
 
