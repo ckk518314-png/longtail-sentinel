@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>LongTail Sentinel — Solana new-pool risk memos</title>
+<style>
+body{font-family:system-ui,sans-serif;margin:2rem;background:#0d1117;color:#e6edf3}
+.card{background:#161b22;border:1px solid #30363d;border-radius:12px;padding:1rem 1.5rem;margin:1rem 0}
+.badge{color:#fff;border-radius:999px;padding:.15rem .7rem;font-size:.85rem;vertical-align:middle}
+table{border-collapse:collapse;width:100%}td,th{border-bottom:1px solid #30363d;padding:.35rem .6rem;text-align:left}
+.src{color:#8b949e;font-size:.85rem}.pool{color:#8b949e;word-break:break-all}
+</style></head><body>
+<h1>LongTail Sentinel</h1>
+<p>Deterministic risk memos for fresh Solana pools. Every number cites its
+source endpoint; unknown fields stay unknown and earn no score points.</p>
+<p><strong>Mock data (bundled fixtures) — run sentinel.py --live for real pools.</strong></p>
+<section class="card">
+<h2>ALPHA
+<span class="badge" style="background:#1a7f37">WATCH · 85/100</span></h2>
+<p class="pool">Pool: MockPoolA1111111111111111111111111111111111</p>
+<table><tr><th>Metric</th><th>Value</th><th>Source</th></tr><tr><td>liquidity_usd</td><td>182,000</td><td class='src'>mock fixture (bundled)</td></tr><tr><td>volume_24h_usd</td><td>94,000</td><td class='src'>mock fixture (bundled)</td></tr><tr><td>age_hours</td><td>9.50</td><td class='src'>mock fixture (bundled)</td></tr><tr><td>gt_score</td><td>78</td><td class='src'>mock fixture (bundled)</td></tr><tr><td>top10_holder_pct</td><td>24.00</td><td class='src'>mock fixture (bundled)</td></tr><tr><td>mint_authority</td><td>none (renounced)</td><td class='src'>mock fixture (bundled)</td></tr><tr><td>freeze_authority</td><td>none (renounced)</td><td class='src'>mock fixture (bundled)</td></tr></table>
+<ul><li>liquidity &gt;= $100k</li><li>holder spread ok (&lt;30% top-10)</li><li>GT Score &gt;= 70</li></ul></section>
+<section class="card">
+<h2>BRAVO
+<span class="badge" style="background:#cf222e">AVOID · 0/100</span></h2>
+<p class="pool">Pool: MockPoolB2222222222222222222222222222222222</p>
+<table><tr><th>Metric</th><th>Value</th><th>Source</th></tr><tr><td>liquidity_usd</td><td>21,000</td><td class='src'>mock fixture (bundled)</td></tr><tr><td>volume_24h_usd</td><td>260,000</td><td class='src'>mock fixture (bundled)</td></tr><tr><td>age_hours</td><td>1.20</td><td class='src'>mock fixture (bundled)</td></tr><tr><td>gt_score</td><td>41</td><td class='src'>mock fixture (bundled)</td></tr><tr><td>top10_holder_pct</td><td>63.00</td><td class='src'>mock fixture (bundled)</td></tr><tr><td>mint_authority</td><td>MockMintAuth222</td><td class='src'>mock fixture (bundled)</td></tr><tr><td>freeze_authority</td><td>none (renounced)</td><td class='src'>mock fixture (bundled)</td></tr></table>
+<ul><li>thin liquidity &lt; $30k</li><li>mint authority still live</li><li>top-10 holders &gt; 50%</li><li>GT Score &lt; 50</li><li>pool younger than 3h</li></ul></section>
+<section class="card">
+<h2>CHARLIE
+<span class="badge" style="background:#1a7f37">WATCH · 85/100</span></h2>
+<p class="pool">Pool: MockPoolC3333333333333333333333333333333333</p>
+<table><tr><th>Metric</th><th>Value</th><th>Source</th></tr><tr><td>liquidity_usd</td><td>640,000</td><td class='src'>mock fixture (bundled)</td></tr><tr><td>volume_24h_usd</td><td>150,000</td><td class='src'>mock fixture (bundled)</td></tr><tr><td>age_hours</td><td>72.00</td><td class='src'>mock fixture (bundled)</td></tr><tr><td>gt_score</td><td>88</td><td class='src'>mock fixture (bundled)</td></tr><tr><td>top10_holder_pct</td><td>15.00</td><td class='src'>mock fixture (bundled)</td></tr><tr><td>mint_authority</td><td>none (renounced)</td><td class='src'>mock fixture (bundled)</td></tr><tr><td>freeze_authority</td><td>none (renounced)</td><td class='src'>mock fixture (bundled)</td></tr></table>
+<ul><li>liquidity &gt;= $100k</li><li>holder spread ok (&lt;30% top-10)</li><li>GT Score &gt;= 70</li></ul></section>
+<footer><p>Score/verdict computed by LongTail Sentinel, not CoinGecko.
+Data: CoinGecko API.</p></footer>
+</body></html>

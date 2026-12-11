@@ -1,0 +1,6 @@
+.env
+__pycache__/
+data/*.jsonl
+REPORT.md
+BUILD-PLAN.md
+EXTERNAL-BRIEF-*.md
