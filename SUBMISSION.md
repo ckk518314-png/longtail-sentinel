@@ -26,8 +26,8 @@ Deadline: 2026-12-16 07:59 CST (2026-12-15 23:59 UTC).
 - [x] README: setup, .env.example, How CoinGecko, How Solana, attribution
 - [x] Public GitHub repo: https://github.com/ckk518314-png/longtail-sentinel
 - [x] Demo video link: https://youtu.be/ap9QvaeimTQ
-- [ ] Superteam Earn submit on AI Agents listing + receipt screenshot
-- [ ] Final double-check: rules once, artifact once
+- [x] Superteam Earn submitted 2026-12-11 11:38 CST as Sun: "Submission created successfully" / "Submission Received!", listing button now "Edit Submission", 425 submissions, no submission ID shown
+- [x] Final double-check: rules once, artifact once (fields re-read verbatim before submit)
 
 Honest limits: no scheduler/autonomous loop, outcome ledger, or wallet
 check yet; live fresh pools skew AVOID (thin/young) — differentiation
